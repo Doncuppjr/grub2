@@ -17,7 +17,7 @@
 Name:		grub2
 Epoch:		1
 Version:	2.12
-Release:	53%{?dist}
+Release:	54%{?dist}
 Summary:	Bootloader with support for Linux, Multiboot and more
 License:	GPL-3.0-or-later
 URL:		http://www.gnu.org/software/grub/
@@ -608,6 +608,11 @@ fi
 %endif
 
 %changelog
+* Wed Mar 18 2026 Josue Hernandez <josherna@redhat.com> - 2.12-54
+- verifiers: Allocate EFI pages instead of grub_malloc for verified buffer
+- Resolves: #2427945
+- Resolves: #2263643
+
 * Wed Jan 21 2026 Hans de Goede <johannes.goede@oss.qualcomm.com> - 2.12-53
 - Revert "Add support for Linux EFI stub loading on arm architectures"
   this fixes aarch64 kernels with stubble-/systemd-stub not booting
