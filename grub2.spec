@@ -17,7 +17,7 @@
 Name:		grub2
 Epoch:		1
 Version:	2.12
-Release:	54%{?dist}
+Release:	55%{?dist}
 Summary:	Bootloader with support for Linux, Multiboot and more
 License:	GPL-3.0-or-later
 URL:		http://www.gnu.org/software/grub/
@@ -608,6 +608,9 @@ fi
 %endif
 
 %changelog
+* Fri Mar 20 2026 Peter Jones <pjones@redhat.com> - 2.12-55
+- Kick off another build to test nirik's work on the builders.
+
 * Wed Mar 18 2026 Josue Hernandez <josherna@redhat.com> - 2.12-54
 - verifiers: Allocate EFI pages instead of grub_malloc for verified buffer
 - Resolves: #2427945
