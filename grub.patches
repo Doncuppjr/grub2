@@ -416,4 +416,3 @@ Patch0416: 0416-Revert-Add-support-for-Linux-EFI-stub-loading-on-arm.patch
 Patch0417: 0417-loader-efi-linux.c-Free-mempath-after-use.patch
 Patch0418: 0418-loader-efi-linux.c-Unload-image-on-errors.patch
 Patch0419: 0419-loader-efi-linux.c-Disable-code-not-used-on-x86-when.patch
-Patch0420: 0420-verifiers-Allocate-EFI-pages-instead-of-grub_malloc-.patch
