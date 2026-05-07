@@ -17,7 +17,7 @@
 Name:		grub2
 Epoch:		1
 Version:	2.12
-Release:	57%{?dist}
+Release:	58%{?dist}
 Summary:	Bootloader with support for Linux, Multiboot and more
 License:	GPL-3.0-or-later
 URL:		http://www.gnu.org/software/grub/
@@ -608,6 +608,10 @@ fi
 %endif
 
 %changelog
+* Thu May 07 2026 Leo Sandoval <lsandova@redhat.com> - 2.12-58
+- util/grub-editenv: remove stale env_block on unsupported filesystem
+- Related: #2457333
+
 * Fri Apr 10 2026 Leo Sandoval <lsandova@redhat.com> - 2.12-57
 - Move the EFI config's stub generation into EFI posttrans
 - Resolves: #2457071
