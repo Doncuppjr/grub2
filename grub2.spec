@@ -17,7 +17,7 @@
 Name:		grub2
 Epoch:		1
 Version:	2.12
-Release:	58%{?dist}
+Release:	59%{?dist}
 Summary:	Bootloader with support for Linux, Multiboot and more
 License:	GPL-3.0-or-later
 URL:		http://www.gnu.org/software/grub/
@@ -608,6 +608,10 @@ fi
 %endif
 
 %changelog
+* Sat May 30 2026 Hans de Goede <johannes.goede@oss.qualcomm.com> - 2.12-59
+- Fix default kernel not getting updated when using kernel-uki-dtbloader
+- Resolves: #2463620
+
 * Thu May 07 2026 Leo Sandoval <lsandova@redhat.com> - 2.12-58
 - util/grub-editenv: remove stale env_block on unsupported filesystem
 - Related: #2457333
