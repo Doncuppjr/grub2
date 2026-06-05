@@ -17,7 +17,7 @@
 Name:		grub2
 Epoch:		1
 Version:	2.12
-Release:	59%{?dist}
+Release:	60%{?dist}
 Summary:	Bootloader with support for Linux, Multiboot and more
 License:	GPL-3.0-or-later
 URL:		http://www.gnu.org/software/grub/
@@ -608,6 +608,10 @@ fi
 %endif
 
 %changelog
+* Fri Jun 05 2026 Rolv Apneseth <rapneset@redhat.com> - 2.12-60
+- mdraid: fix metadata 1.0 detection in userspace utilities on IEEE1275
+- grub-install: use search.fs_uuid for RAID1 on IEEE1275
+
 * Sat May 30 2026 Hans de Goede <johannes.goede@oss.qualcomm.com> - 2.12-59
 - Fix default kernel not getting updated when using kernel-uki-dtbloader
 - Resolves: #2463620

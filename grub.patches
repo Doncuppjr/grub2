@@ -418,3 +418,5 @@ Patch0418: 0418-loader-efi-linux.c-Unload-image-on-errors.patch
 Patch0419: 0419-loader-efi-linux.c-Disable-code-not-used-on-x86-when.patch
 Patch0420: 0420-util-grub-editenv-remove-stale-env_block-on-unsuppor.patch
 Patch0421: 0421-grub-get-kernel-settings-Treate-kernel-uki-dtbloader.patch
+Patch0422: 0422-mdraid-fix-metadata-1.0-detection-in-userspace-utils-on-IEEE1275.patch
+Patch0423: 0423-grub-install-use-search.fs_uuid-for-RAID1-on-IEEE1275.patch
