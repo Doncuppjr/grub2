@@ -62,6 +62,7 @@ mksquashfs memdisk memdisk.squashfs -comp lzo			\
 	-c '%{SOURCE17}'                                        \\\
 	-p /EFI/%{efi_vendor}					\\\
 	--disable-tpm-string-pcr                                \\\
+	--package-string "GRUB CC %{version}-%{release}"	\\\
 	${GRUB_MODULES}						\
 %{4}./grub-mkimage -O %{1} -o %{3}.orig				\\\
 	-d grub-core						\\\
@@ -70,6 +71,7 @@ mksquashfs memdisk memdisk.squashfs -comp lzo			\
 	-m memdisk.squashfs					\\\
 	-p /EFI/BOOT						\\\
 	--disable-tpm-string-pcr                                \\\
+	--package-string "GRUB CC %{version}-%{release}"	\\\
 	${GRUB_CC_MODULES}						\
 %{expand:%%define ___pesign_client_cert %{?___pesign_client_cert}%{!?___pesign_client_cert:%{__pesign_client_cert}}} \
 %{?__pesign_client_cert:%{expand:%%define __pesign_client_cert %{___pesign_client_cert}}} \
