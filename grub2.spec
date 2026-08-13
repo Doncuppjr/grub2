@@ -17,7 +17,7 @@
 Name:		grub2
 Epoch:		1
 Version:	2.12
-Release:	63%{?dist}
+Release:	64%{?dist}
 Summary:	Bootloader with support for Linux, Multiboot and more
 License:	GPL-3.0-or-later
 URL:		http://www.gnu.org/software/grub/
@@ -611,6 +611,15 @@ fi
 %endif
 
 %changelog
+* Thu Aug 13 2026 Leo Sandoval <lsandova@redhat.com> - 2.12-64
+- mm: try allocating regions above defined limit as last resource
+- Related: #2263643
+- Related: #2427945
+- Related: #2422881
+- Related: #2453022
+- Related: #2451630
+- Related: #2450672
+
 * Thu Jun 25 2026 Leo Sandoval <lsandova@redhat.com> - 2.12-63
 - spec efi postttrans: remove mountpoint check
 - Related: #2492140
