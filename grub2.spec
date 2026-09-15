@@ -17,7 +17,7 @@
 Name:		grub2
 Epoch:		1
 Version:	2.12
-Release:	64%{?dist}
+Release:	65%{?dist}
 Summary:	Bootloader with support for Linux, Multiboot and more
 License:	GPL-3.0-or-later
 URL:		http://www.gnu.org/software/grub/
@@ -611,6 +611,10 @@ fi
 %endif
 
 %changelog
+* Tue Sep 15 2026 Josue Hernandez <josherna@redhat.com> - 2.12-65
+- Fix /usr/lib/efi folders ownership
+- Resolves: #2528260
+
 * Thu Aug 13 2026 Leo Sandoval <lsandova@redhat.com> - 2.12-64
 - mm: try allocating regions above defined limit as last resource
 - Related: #2263643
