@@ -444,3 +444,4 @@ Patch0449: 0449-Revert-Use-medany-instead-of-large-model-for-RISCV.patch
 Patch0450: 0450-configure-Add-mno-relax-on-riscv.patch
 Patch0451: 0451-configure-Defer-check-for-mcmodel-large-until-PIC-PI.patch
 Patch0452: 0452-platform-Return-i386-pc-when-proc-device-tree-is-pre.patch
+Patch0453: 0453-term-serial-Reject-caller-supplied-port-addresses-un.patch
