@@ -9,7 +9,7 @@ Signed-off-by: Leo Sandoval <lsandova@redhat.com>
  1 file changed, 1 insertion(+), 1 deletion(-)
 
 diff --git a/grub-core/net/arp.c b/grub-core/net/arp.c
-index 8bf0a06e1..7adeb7447 100644
+index 8bf0a06e193..7adeb7447b4 100644
 --- a/grub-core/net/arp.c
 +++ b/grub-core/net/arp.c
 @@ -159,7 +159,7 @@ grub_net_arp_receive (struct grub_net_buff *nb, struct grub_net_card *card,

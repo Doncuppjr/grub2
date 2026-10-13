@@ -1,5 +1,5 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
-From: Matyáš Kroupa <kroupa.matyas@gmail.com>
+From: =?UTF-8?q?Maty=C3=A1=C5=A1=20Kroupa?= <kroupa.matyas@gmail.com>
 Date: Fri, 30 Aug 2024 16:28:21 +0200
 Subject: [PATCH] Enable building blscfg module on xen and xen_pvh
 MIME-Version: 1.0
@@ -16,7 +16,7 @@ Signed-off-by: Matyáš Kroupa <kroupa.matyas@gmail.com>
  1 file changed, 2 insertions(+)
 
 diff --git a/grub-core/Makefile.core.def b/grub-core/Makefile.core.def
-index 6ff4835..95fd18d 100644
+index 6ff4835340d..95fd18d2dde 100644
 --- a/grub-core/Makefile.core.def
 +++ b/grub-core/Makefile.core.def
 @@ -880,6 +880,8 @@ module = {
@@ -26,7 +26,5 @@ index 6ff4835..95fd18d 100644
 +  enable = xen;
 +  enable = i386_xen_pvh;
  };
-
+ 
  module = {
---
-2.46.0

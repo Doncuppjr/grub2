@@ -17,7 +17,7 @@ Reviewed-by: Leo Sandoval <lsandova@redhat.com>
  1 file changed, 5 insertions(+)
 
 diff --git a/grub-core/term/ns8250-spcr.c b/grub-core/term/ns8250-spcr.c
-index d52b52c26..86f1aa078 100644
+index d52b52c2656..86f1aa078c5 100644
 --- a/grub-core/term/ns8250-spcr.c
 +++ b/grub-core/term/ns8250-spcr.c
 @@ -75,6 +75,11 @@ grub_ns8250_spcr_init (void)

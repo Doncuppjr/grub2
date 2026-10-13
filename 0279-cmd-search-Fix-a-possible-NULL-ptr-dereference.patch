@@ -14,7 +14,7 @@ Co-authored-by: Chuong Tran <anhchuong89@gmail.com>
  1 file changed, 15 insertions(+), 13 deletions(-)
 
 diff --git a/grub-core/commands/search.c b/grub-core/commands/search.c
-index 9dd937e6df4e..d538b36219fb 100644
+index 9dd937e6df4..d538b36219f 100644
 --- a/grub-core/commands/search.c
 +++ b/grub-core/commands/search.c
 @@ -212,24 +212,26 @@ iterate_device (const char *name, void *data)

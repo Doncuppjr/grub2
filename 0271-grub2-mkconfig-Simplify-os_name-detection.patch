@@ -8,7 +8,7 @@ Subject: [PATCH] grub2-mkconfig: Simplify os_name detection
  1 file changed, 1 insertion(+), 6 deletions(-)
 
 diff --git a/util/grub-mkconfig.in b/util/grub-mkconfig.in
-index efa36cc45a69..8b7883072e46 100644
+index b560aae6c5f..6f48c5dab5f 100644
 --- a/util/grub-mkconfig.in
 +++ b/util/grub-mkconfig.in
 @@ -109,12 +109,7 @@ do

@@ -16,7 +16,7 @@ Reviewed-by: Daniel Kiper <daniel.kiper@oracle.com>
  1 file changed, 5 insertions(+)
 
 diff --git a/grub-core/fs/tar.c b/grub-core/fs/tar.c
-index c551ed6b5..646bce5eb 100644
+index c551ed6b520..646bce5ebf6 100644
 --- a/grub-core/fs/tar.c
 +++ b/grub-core/fs/tar.c
 @@ -78,6 +78,7 @@ grub_cpio_find_file (struct grub_archelp_data *data, char **name,

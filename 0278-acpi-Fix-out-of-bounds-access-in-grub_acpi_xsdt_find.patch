@@ -20,7 +20,7 @@ Signed-off-by: Benjamin Herrenschmidt <benh@kernel.crashing.org>
  1 file changed, 1 insertion(+), 1 deletion(-)
 
 diff --git a/grub-core/kern/acpi.c b/grub-core/kern/acpi.c
-index 48ded4e2ea6e..8ff0835d501f 100644
+index 48ded4e2ea6..8ff0835d501 100644
 --- a/grub-core/kern/acpi.c
 +++ b/grub-core/kern/acpi.c
 @@ -75,7 +75,7 @@ grub_acpi_xsdt_find_table (struct grub_acpi_table_header *xsdt, const char *sig)

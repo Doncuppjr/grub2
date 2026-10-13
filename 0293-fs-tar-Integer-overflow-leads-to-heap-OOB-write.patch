@@ -20,7 +20,7 @@ Reviewed-by: Alec Brown <alec.r.brown@oracle.com>
  1 file changed, 18 insertions(+), 5 deletions(-)
 
 diff --git a/grub-core/fs/tar.c b/grub-core/fs/tar.c
-index 646bce5eb..386c09022 100644
+index 646bce5ebf6..386c090226f 100644
 --- a/grub-core/fs/tar.c
 +++ b/grub-core/fs/tar.c
 @@ -25,6 +25,7 @@

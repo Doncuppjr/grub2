@@ -29,7 +29,7 @@ Reviewed-by: Daniel Kiper <daniel.kiper@oracle.com>
  1 file changed, 29 insertions(+), 12 deletions(-)
 
 diff --git a/grub-core/fs/jfs.c b/grub-core/fs/jfs.c
-index 88fb884df..2bde48d45 100644
+index 88fb884dfb9..2bde48d45c2 100644
 --- a/grub-core/fs/jfs.c
 +++ b/grub-core/fs/jfs.c
 @@ -265,6 +265,20 @@ static grub_dl_t my_mod;
