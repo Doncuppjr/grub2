@@ -17,7 +17,7 @@
 Name:		grub2
 Epoch:		1
 Version:	2.12
-Release:	82%{?dist}
+Release:	83%{?dist}
 Summary:	Bootloader with support for Linux, Multiboot and more
 License:	GPL-3.0-or-later
 URL:		http://www.gnu.org/software/grub/
@@ -702,6 +702,10 @@ fi
 %endif
 
 %changelog
+i* Tue Oct 13 2026 Dennis Gilmore <dennis@ausil.us> - 2.12-83
+- Add patch to try try allocating in the lower 4GB first
+- Resolves: #2459477
+
 * Fri Oct 02 2026 Leo Sandoval <lsandova@redhat.com> - 2.12-82
 - Include chain module on aarch64, arm and riscv64 platforms
 - Resolves: #2545182
