@@ -16,10 +16,10 @@ Signed-off-by: Leo Sandoval <lsandova@redhat.com>
  6 files changed, 71 insertions(+), 71 deletions(-)
 
 diff --git a/grub-core/loader/efi/chainloader.c b/grub-core/loader/efi/chainloader.c
-index 9b1cc3fd41d..7652f5a9291 100644
+index 5cd6f6a59..460a44041 100644
 --- a/grub-core/loader/efi/chainloader.c
 +++ b/grub-core/loader/efi/chainloader.c
-@@ -553,7 +553,7 @@ handle_image (struct grub_secureboot_chainloader_context *load_context)
+@@ -555,7 +555,7 @@ handle_image (struct grub_secureboot_chainloader_context *load_context)
    grub_uint32_t buffer_size;
    int found_entry_point = 0;
    int rc;
@@ -29,7 +29,7 @@ index 9b1cc3fd41d..7652f5a9291 100644
    b = grub_efi_system_table->boot_services;
  
 diff --git a/include/grub/efi/api.h b/include/grub/efi/api.h
-index 2376182d735..5047ecf28c5 100644
+index 2376182d7..5047ecf28 100644
 --- a/include/grub/efi/api.h
 +++ b/include/grub/efi/api.h
 @@ -1094,11 +1094,11 @@ typedef struct grub_efi_bios_device_path grub_efi_bios_device_path_t;
@@ -145,7 +145,7 @@ index 2376182d735..5047ecf28c5 100644
  			    grub_efi_physical_address_t base_address,
  			    grub_efi_uint64_t length,
 diff --git a/include/grub/efi/dhcp.h b/include/grub/efi/dhcp.h
-index fdb88eb810e..d996716e409 100644
+index fdb88eb81..d996716e4 100644
 --- a/include/grub/efi/dhcp.h
 +++ b/include/grub/efi/dhcp.h
 @@ -123,7 +123,7 @@ struct grub_efi_dhcp4_config_data {
@@ -248,7 +248,7 @@ index fdb88eb810e..d996716e409 100644
  	    grub_efi_uint32_t *option_count,
  	    grub_efi_dhcp6_packet_option_t *packet_option_list[]);
 diff --git a/include/grub/efi/edid.h b/include/grub/efi/edid.h
-index 43c0c4372f7..ac1b8e2fdac 100644
+index 43c0c4372..ac1b8e2fd 100644
 --- a/include/grub/efi/edid.h
 +++ b/include/grub/efi/edid.h
 @@ -33,7 +33,7 @@
@@ -261,7 +261,7 @@ index 43c0c4372f7..ac1b8e2fdac 100644
  				    grub_efi_uint32_t *attributes,
  				    grub_efi_uintn_t *edidsize,
 diff --git a/include/grub/efi/http.h b/include/grub/efi/http.h
-index ad164ba1913..242d001b624 100644
+index ad164ba19..242d001b6 100644
 --- a/include/grub/efi/http.h
 +++ b/include/grub/efi/http.h
 @@ -188,27 +188,27 @@ typedef struct {
@@ -299,7 +299,7 @@ index ad164ba1913..242d001b624 100644
  typedef struct grub_efi_http grub_efi_http_t;
  
 diff --git a/include/grub/efi/pci.h b/include/grub/efi/pci.h
-index b17245549f5..a90f6104228 100644
+index b17245549..a90f61042 100644
 --- a/include/grub/efi/pci.h
 +++ b/include/grub/efi/pci.h
 @@ -48,7 +48,7 @@ typedef enum

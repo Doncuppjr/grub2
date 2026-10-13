@@ -19,7 +19,7 @@ Reviewed-by: Daniel Kiper <daniel.kiper@oracle.com>
  2 files changed, 58 insertions(+), 13 deletions(-)
 
 diff --git a/grub-core/fs/ntfs.c b/grub-core/fs/ntfs.c
-index dbda720e1ee..1c678f3d0e0 100644
+index dbda720e1..1c678f3d0 100644
 --- a/grub-core/fs/ntfs.c
 +++ b/grub-core/fs/ntfs.c
 @@ -70,6 +70,25 @@ res_attr_data_len (void *res_attr_ptr)
@@ -169,7 +169,7 @@ index dbda720e1ee..1c678f3d0e0 100644
      }
    pp = find_attr (at, attr);
 diff --git a/include/grub/ntfs.h b/include/grub/ntfs.h
-index ec1c4db3833..2c80784039f 100644
+index ec1c4db38..2c8078403 100644
 --- a/include/grub/ntfs.h
 +++ b/include/grub/ntfs.h
 @@ -89,6 +89,8 @@ enum

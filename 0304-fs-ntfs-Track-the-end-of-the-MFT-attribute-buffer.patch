@@ -20,7 +20,7 @@ Reviewed-by: Daniel Kiper <daniel.kiper@oracle.com>
  2 files changed, 29 insertions(+), 6 deletions(-)
 
 diff --git a/grub-core/fs/ntfs.c b/grub-core/fs/ntfs.c
-index 8a5384247d7..dbda720e1ee 100644
+index 8a5384247..dbda720e1 100644
 --- a/grub-core/fs/ntfs.c
 +++ b/grub-core/fs/ntfs.c
 @@ -119,13 +119,20 @@ static grub_err_t read_data (struct grub_ntfs_attr *at, grub_uint8_t *pa,
@@ -128,7 +128,7 @@ index 8a5384247d7..dbda720e1ee 100644
  
    if (pa >= mft->buf + (mft->data->mft_size << GRUB_NTFS_BLK_SHR))
 diff --git a/include/grub/ntfs.h b/include/grub/ntfs.h
-index d1a6af6967f..ec1c4db3833 100644
+index d1a6af696..ec1c4db38 100644
 --- a/include/grub/ntfs.h
 +++ b/include/grub/ntfs.h
 @@ -134,6 +134,7 @@ struct grub_ntfs_attr

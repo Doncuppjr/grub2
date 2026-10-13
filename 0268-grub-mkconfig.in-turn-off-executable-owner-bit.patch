@@ -13,7 +13,7 @@ Signed-off-by: Leo Sandoval <lsandova@redhat.com>
  1 file changed, 1 insertion(+), 1 deletion(-)
 
 diff --git a/util/grub-mkconfig.in b/util/grub-mkconfig.in
-index bec52e052fc..461df7f09af 100644
+index bec52e052..461df7f09 100644
 --- a/util/grub-mkconfig.in
 +++ b/util/grub-mkconfig.in
 @@ -316,7 +316,7 @@ and /etc/grub.d/* files or please file a bug report with

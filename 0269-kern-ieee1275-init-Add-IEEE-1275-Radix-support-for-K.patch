@@ -16,7 +16,7 @@ Reviewed-by: Daniel Kiper <daniel.kiper@oracle.com>
  1 file changed, 62 insertions(+), 1 deletion(-)
 
 diff --git a/grub-core/kern/ieee1275/init.c b/grub-core/kern/ieee1275/init.c
-index 13e8a5b4bb8..6c5f4fb77af 100644
+index 13e8a5b4b..6c5f4fb77 100644
 --- a/grub-core/kern/ieee1275/init.c
 +++ b/grub-core/kern/ieee1275/init.c
 @@ -113,6 +113,16 @@ grub_addr_t grub_ieee1275_original_stack;

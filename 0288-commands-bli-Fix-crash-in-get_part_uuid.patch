@@ -36,7 +36,7 @@ Reviewed-by: Daniel Kiper <daniel.kiper@oracle.com>
  1 file changed, 19 insertions(+), 1 deletion(-)
 
 diff --git a/grub-core/commands/bli.c b/grub-core/commands/bli.c
-index e0d8a54f7be..298c5f70a87 100644
+index e0d8a54f7bea..298c5f70a876 100644
 --- a/grub-core/commands/bli.c
 +++ b/grub-core/commands/bli.c
 @@ -48,6 +48,22 @@ get_part_uuid (const char *device_name, char **part_uuid)

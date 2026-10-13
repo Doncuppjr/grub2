@@ -28,7 +28,7 @@ Signed-off-by: Hans de Goede <hdegoede@redhat.com>
  3 files changed, 7 insertions(+), 4 deletions(-)
 
 diff --git a/grub-core/kern/efi/debug.c b/grub-core/kern/efi/debug.c
-index 5d2ab1a36ff..5ac194fc8f4 100644
+index 5d2ab1a36ff4..5ac194fc8f46 100644
 --- a/grub-core/kern/efi/debug.c
 +++ b/grub-core/kern/efi/debug.c
 @@ -26,7 +26,7 @@ grub_cmd_gdbinfo (struct grub_command *cmd __attribute__ ((unused)),
@@ -41,7 +41,7 @@ index 5d2ab1a36ff..5ac194fc8f4 100644
  }
  
 diff --git a/grub-core/kern/efi/init.c b/grub-core/kern/efi/init.c
-index d35d6974734..ce8a7fe7122 100644
+index d35d69747342..ce8a7fe7122f 100644
 --- a/grub-core/kern/efi/init.c
 +++ b/grub-core/kern/efi/init.c
 @@ -157,7 +157,7 @@ grub_efi_init (void)
@@ -54,7 +54,7 @@ index d35d6974734..ce8a7fe7122 100644
  
    grub_efi_register_debug_commands ();
 diff --git a/include/grub/efi/debug.h b/include/grub/efi/debug.h
-index c2d2a03b06f..961e591afa3 100644
+index c2d2a03b06f1..961e591afa3e 100644
 --- a/include/grub/efi/debug.h
 +++ b/include/grub/efi/debug.h
 @@ -27,7 +27,7 @@

@@ -13,7 +13,7 @@ Signed-off-by: Leo Sandoval <lsandova@redhat.com>
  1 file changed, 1 insertion(+), 1 deletion(-)
 
 diff --git a/grub-core/disk/ahci.c b/grub-core/disk/ahci.c
-index e7b5dc5f20a..b247161b90c 100644
+index e7b5dc5f2..b247161b9 100644
 --- a/grub-core/disk/ahci.c
 +++ b/grub-core/disk/ahci.c
 @@ -1038,7 +1038,7 @@ grub_ahci_readwrite_real (struct grub_ahci_device *dev,

@@ -14,7 +14,7 @@ Signed-off-by: Nicolas Frayer <nfrayer@redhat.com>
  1 file changed, 1 insertion(+), 2 deletions(-)
 
 diff --git a/util/grub-mkconfig.in b/util/grub-mkconfig.in
-index 6f48c5dab5f..1cfb5873ff2 100644
+index 8b7883072e46..31a72a39e0cf 100644
 --- a/util/grub-mkconfig.in
 +++ b/util/grub-mkconfig.in
 @@ -110,8 +110,7 @@ do

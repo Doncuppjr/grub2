@@ -16,7 +16,7 @@ Reviewed-by: Daniel Kiper <daniel.kiper@oracle.com>
  1 file changed, 3 insertions(+)
 
 diff --git a/grub-core/fs/f2fs.c b/grub-core/fs/f2fs.c
-index 855e24618c2..db8a65f8d56 100644
+index 855e24618..db8a65f8d 100644
 --- a/grub-core/fs/f2fs.c
 +++ b/grub-core/fs/f2fs.c
 @@ -872,6 +872,9 @@ grub_f2fs_mount (grub_disk_t disk)

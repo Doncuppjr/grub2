@@ -14,7 +14,7 @@ Reviewed-by: Daniel Kiper <daniel.kiper@oracle.com>
  1 file changed, 39 insertions(+)
 
 diff --git a/include/grub/misc.h b/include/grub/misc.h
-index db517acd592..6b1e084af02 100644
+index db517acd5..6b1e084af 100644
 --- a/include/grub/misc.h
 +++ b/include/grub/misc.h
 @@ -72,6 +72,45 @@ grub_stpcpy (char *dest, const char *src)

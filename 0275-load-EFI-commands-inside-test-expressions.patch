@@ -15,7 +15,7 @@ Signed-off-by: Leo Sandoval <lsandova@redhat.com>
  2 files changed, 4 insertions(+), 3 deletions(-)
 
 diff --git a/util/grub.d/25_bli.in b/util/grub.d/25_bli.in
-index 26e27a01975..00a8d7159c0 100644
+index 26e27a019..00a8d7159 100644
 --- a/util/grub.d/25_bli.in
 +++ b/util/grub.d/25_bli.in
 @@ -19,6 +19,8 @@ set -e
@@ -29,7 +29,7 @@ index 26e27a01975..00a8d7159c0 100644
  fi
  EOF
 diff --git a/util/grub.d/30_uefi-firmware.in b/util/grub.d/30_uefi-firmware.in
-index 1c2365ddbd3..1ef31e08f6b 100644
+index 1c2365ddb..1ef31e08f 100644
 --- a/util/grub.d/30_uefi-firmware.in
 +++ b/util/grub.d/30_uefi-firmware.in
 @@ -32,8 +32,7 @@ gettext_printf "Adding boot menu entry for UEFI Firmware Settings ...\n" >&2

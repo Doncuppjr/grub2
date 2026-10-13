@@ -19,7 +19,7 @@ Reviewed-by: Alec Brown <alec.r.brown@oracle.com>
  1 file changed, 15 insertions(+), 2 deletions(-)
 
 diff --git a/grub-core/fs/jfs.c b/grub-core/fs/jfs.c
-index 6f7c4390498..32dec7fb7a1 100644
+index 6f7c43904..32dec7fb7 100644
 --- a/grub-core/fs/jfs.c
 +++ b/grub-core/fs/jfs.c
 @@ -41,6 +41,12 @@ GRUB_MOD_LICENSE ("GPLv3+");
