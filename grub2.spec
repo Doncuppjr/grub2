@@ -17,7 +17,7 @@
 Name:		grub2
 Epoch:		1
 Version:	2.12
-Release:	66%{?dist}
+Release:	67%{?dist}
 Summary:	Bootloader with support for Linux, Multiboot and more
 License:	GPL-3.0-or-later
 URL:		http://www.gnu.org/software/grub/
@@ -611,6 +611,9 @@ fi
 %endif
 
 %changelog
+* Mon Dec 14 2026 Donald A. Cupp Jr. <784950+Doncuppjr@users.noreply.github.com> - 2.12-67
+- Keep BIOS initrds above the kernel initialization area
+
 * Tue Sep 29 2026 Nicolas Frayer <nfrayer@redhat.con> - 2.12-66
 - Add play.mod in the module list
 - Resolves: #2533633
