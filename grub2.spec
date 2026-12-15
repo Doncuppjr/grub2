@@ -17,7 +17,7 @@
 Name:		grub2
 Epoch:		1
 Version:	2.12
-Release:	83%{?dist}
+Release:	84%{?dist}
 Summary:	Bootloader with support for Linux, Multiboot and more
 License:	GPL-3.0-or-later
 URL:		http://www.gnu.org/software/grub/
@@ -702,6 +702,9 @@ fi
 %endif
 
 %changelog
+* Tue Dec 15 2026 Donald A. Cupp Jr. <784950+Doncuppjr@users.noreply.github.com> - 2.12-84
+- Keep BIOS initrds above the kernel initialization area
+
 i* Tue Oct 13 2026 Dennis Gilmore <dennis@ausil.us> - 2.12-83
 - Add patch to try try allocating in the lower 4GB first
 - Resolves: #2459477

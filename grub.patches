@@ -445,3 +445,4 @@ Patch0450: 0450-configure-Defer-check-for-mcmodel-large-until-PIC-PI.patch
 Patch0451: 0451-bli-Allow-overriding-PACKAGE_STRING-via-grub-mkimage.patch
 Patch0452: 0452-term-serial-Reject-caller-supplied-port-addresses-un.patch
 Patch0453: 0453-kern-efi-mm-try-allocating-in-the-lower-4GB-first.patch
+Patch0454: 0454-i386-pc-keep-initrd-above-kernel-init-window.patch
