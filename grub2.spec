@@ -17,7 +17,7 @@
 Name:		grub2
 Epoch:		1
 Version:	2.12
-Release:	89%{?dist}
+Release:	90%{?dist}
 Summary:	Bootloader with support for Linux, Multiboot and more
 License:	GPL-3.0-or-later
 URL:		http://www.gnu.org/software/grub/
@@ -719,6 +719,9 @@ fi
 %endif
 
 %changelog
+* Tue Dec 15 2026 Donald A. Cupp Jr. <784950+Doncuppjr@users.noreply.github.com> - 2.12-90
+- Keep BIOS initrds above the kernel initialization area
+
 * Wed Nov 25 2026 Josue Hernandez <josherna@redhat.com> - 2.12-89
 - tpm: include tpm module in aarch64 arch
 

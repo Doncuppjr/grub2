@@ -447,3 +447,4 @@ Patch0452: 0452-platform-Return-i386-pc-when-proc-device-tree-is-pre.patch
 Patch0453: 0453-term-serial-Reject-caller-supplied-port-addresses-un.patch
 Patch0454: 0454-kern-efi-mm-try-allocating-in-the-lower-4GB-first.patch
 Patch0455: 0455-ieee1275-use-namespace-instead-of-disk-for-PCIe-NVMe.patch
+Patch0456: 0456-i386-pc-keep-initrd-above-kernel-init-window.patch
